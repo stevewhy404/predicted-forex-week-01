@@ -1,0 +1,1 @@
+{"engines":{"node":">=22"},"name":"predicted-forex-week-01-quiet-carry","private":true,"scripts":{"bind":"node bind.mjs","bot":"node bot.mjs","self-test":"node bot.mjs --self-test"},"type":"module"}
